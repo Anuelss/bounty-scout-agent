@@ -1,0 +1,1628 @@
+[
+  {
+    "slug": "across-protocol",
+    "title": "Across Protocol — Bug Bounty Scope (vetting read-only, batch 2 Web3)",
+    "source": "/home/hatch/workspace/bugbounty/across-protocol/scope.md",
+    "chars": 8923,
+    "rewards_mentioned": [
+      "$0 ",
+      "$1,000",
+      "$1,000 ",
+      "$1,000,000",
+      "$1,000,000 ",
+      "$10,000",
+      "$10,000 ",
+      "$250",
+      "$250 ",
+      "$3,000 "
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "bayria",
+    "title": "Bayria — GUGUR verifikasi 13 Des 2026",
+    "source": "/home/hatch/workspace/bugbounty/bayria/scope.md",
+    "chars": 504,
+    "rewards_mentioned": [
+      "$25,000,",
+      "$25k",
+      "$2k",
+      "$400",
+      "$8k"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "betterteam",
+    "title": "Betterteam — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/betterteam/scope.md",
+    "chars": 18113,
+    "rewards_mentioned": [
+      "$1.000",
+      "$150",
+      "$150 ",
+      "$2.000",
+      "$2.000 ",
+      "$400",
+      "$400 ",
+      "$50",
+      "$800 "
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "bullpen",
+    "title": "Bullpen — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/bullpen/scope.md",
+    "chars": 8822,
+    "rewards_mentioned": [
+      "$10.000 ",
+      "$2.500 ",
+      "$25.000 ",
+      "$500",
+      "$500 "
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "configcat",
+    "title": "ConfigCat — Bug Bounty Scope (verifikasi 10 Des 2026)",
+    "source": "/home/hatch/workspace/bugbounty/configcat/scope.md",
+    "chars": 1731,
+    "rewards_mentioned": [
+      "$200",
+      "$5",
+      "$50",
+      "$500"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "cubepath",
+    "title": "CubePath — Scope (verifikasi 12 Des 2026)",
+    "source": "/home/hatch/workspace/bugbounty/cubepath/scope.md",
+    "chars": 1407,
+    "rewards_mentioned": [
+      "$1.000 ",
+      "$1k",
+      "$25.",
+      "$300",
+      "$50 ",
+      "$75",
+      "$75 "
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "darkshare",
+    "title": "DarkShare — GUGUR sesi 12 Des 2026 (belum di-hunt)",
+    "source": "/home/hatch/workspace/bugbounty/darkshare/scope.md",
+    "chars": 278,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "ddownload",
+    "title": "DDownload — GUGUR sesi 11 Des 2026 (belum di-hunt)",
+    "source": "/home/hatch/workspace/bugbounty/ddownload/scope.md",
+    "chars": 402,
+    "rewards_mentioned": [
+      "€1.000"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "deeproots",
+    "title": "DeepRoots — GUGUR 2026-12-10",
+    "source": "/home/hatch/workspace/bugbounty/deeproots/scope.md",
+    "chars": 276,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "dex-trade",
+    "title": "Dex-Trade — GUGUR sesi 12 Des 2026 (belum di-hunt)",
+    "source": "/home/hatch/workspace/bugbounty/dex-trade/scope.md",
+    "chars": 599,
+    "rewards_mentioned": [
+      "$1.000",
+      "$100",
+      "$300",
+      "$50"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "entratus",
+    "title": "Entratus — terverifikasi sebagian 13 Des 2026, BELUM di-hunt",
+    "source": "/home/hatch/workspace/bugbounty/entratus/scope.md",
+    "chars": 689,
+    "rewards_mentioned": [
+      "$100",
+      "$250",
+      "$50",
+      "$500"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "exponent",
+    "title": "Exponent — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/exponent/scope.md",
+    "chars": 6899,
+    "rewards_mentioned": [
+      "$10,000 ",
+      "$100,000 ",
+      "$2,500 ",
+      "$300,000",
+      "$300,000 ",
+      "$5,000 ",
+      "$50,000 ",
+      "$500",
+      "$500 ",
+      "$50k"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "faida",
+    "title": "Faida — GUGUR verifikasi 13 Des 2026",
+    "source": "/home/hatch/workspace/bugbounty/faida/scope.md",
+    "chars": 243,
+    "rewards_mentioned": [
+      "$1.000"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "fastmail",
+    "title": "Fastmail — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/fastmail/scope.md",
+    "chars": 6145,
+    "rewards_mentioned": [
+      "$100",
+      "$100,",
+      "$2.000",
+      "$3.750",
+      "$5,000",
+      "$5.000 ",
+      "$500",
+      "$500,"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "fluid-instadapp",
+    "title": "Fluid / Instadapp — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/fluid-instadapp/scope.md",
+    "chars": 8918,
+    "rewards_mentioned": [
+      "$1,000,",
+      "$10,000",
+      "$10,000 ",
+      "$100,000 ",
+      "$100,000,",
+      "$5,000 ",
+      "$5,000.\n",
+      "$50,000 ",
+      "$500",
+      "$500,000 ",
+      "$500,000,"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "fusiora",
+    "title": "Fusiora — Scope (verifikasi 12 Des 2026 ~14:05 WIB)",
+    "source": "/home/hatch/workspace/bugbounty/fusiora/scope.md",
+    "chars": 1959,
+    "rewards_mentioned": [
+      "€1.000",
+      "€10 ",
+      "€150",
+      "€30",
+      "€400",
+      "€5",
+      "€500",
+      "€700",
+      "€700\n"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "gearbox",
+    "title": "Gearbox — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/gearbox/scope.md",
+    "chars": 8970,
+    "rewards_mentioned": [
+      "$1,000 ",
+      "$100",
+      "$150,000 ",
+      "$150,000,",
+      "$150k",
+      "$1K",
+      "$1k",
+      "$200K",
+      "$20K",
+      "$3,000",
+      "$3,000 ",
+      "$3k"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "gifty",
+    "title": "Gifty — GUGUR sesi 11 Des 2026 (belum di-hunt)",
+    "source": "/home/hatch/workspace/bugbounty/gifty/scope.md",
+    "chars": 412,
+    "rewards_mentioned": [
+      "€1.000"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "h2-nexus",
+    "title": "H2.nexus — GUGUR 2026-12-10",
+    "source": "/home/hatch/workspace/bugbounty/h2-nexus/scope.md",
+    "chars": 261,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "hypehost",
+    "title": "HypeHost — GUGUR sesi 12 Des 2026 (belum di-hunt, domain dijual)",
+    "source": "/home/hatch/workspace/bugbounty/hypehost/scope.md",
+    "chars": 507,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "kamino",
+    "title": "Kamino — Bug Bounty Scope (vetting read-only, batch 2 Web3)",
+    "source": "/home/hatch/workspace/bugbounty/kamino/scope.md",
+    "chars": 8822,
+    "rewards_mentioned": [
+      "$1,000,000",
+      "$1.5M",
+      "$10,000,",
+      "$100,000",
+      "$150,000",
+      "$1M",
+      "$250",
+      "$50,000.\n",
+      "250 USDC"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "klicktipp",
+    "title": "KlickTipp — GUGUR sesi 12 Des 2026 (belum di-hunt)",
+    "source": "/home/hatch/workspace/bugbounty/klicktipp/scope.md",
+    "chars": 332,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "linear",
+    "title": "Linear — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/linear/scope.md",
+    "chars": 6978,
+    "rewards_mentioned": [
+      "$0"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "livesport",
+    "title": "Livesport — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/livesport/scope.md",
+    "chars": 8354,
+    "rewards_mentioned": [
+      "$0",
+      "$1,000 ",
+      "$2,000",
+      "$2,000 ",
+      "$200",
+      "$200 ",
+      "$500",
+      "$500 "
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "mapnodecore",
+    "title": "MapNodeCore — GUGUR 2026-12-10",
+    "source": "/home/hatch/workspace/bugbounty/mapnodecore/scope.md",
+    "chars": 276,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "maxy",
+    "title": "Maxy — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/maxy/scope.md",
+    "chars": 10193,
+    "rewards_mentioned": [
+      "$1.000 ",
+      "$100, ",
+      "$100,000",
+      "$100.000 ",
+      "$100k",
+      "$25.000 ",
+      "$5.000 "
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "minerva",
+    "title": "MINERVA — scope terverifikasi 10 Des 2026 (minervachain.org/bug-bounty + SECURITY.md repo MinervaQuantum/minerva)",
+    "source": "/home/hatch/workspace/bugbounty/minerva/scope.md",
+    "chars": 2884,
+    "rewards_mentioned": [
+      "$1.000",
+      "$2.500",
+      "$5.000"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "neon",
+    "title": "Neon — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/neon/scope.md",
+    "chars": 8140,
+    "rewards_mentioned": [
+      "$0, ",
+      "$1.025",
+      "$1.059",
+      "$100",
+      "$100 ",
+      "$100,",
+      "$150",
+      "$155.650",
+      "$2.000 ",
+      "$200",
+      "$200 ",
+      "$200,"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "nftscan",
+    "title": "NFTScan — GUGUR sesi 11 Des 2026 (belum di-hunt)",
+    "source": "/home/hatch/workspace/bugbounty/nftscan/scope.md",
+    "chars": 527,
+    "rewards_mentioned": [
+      "$1.000"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "oen",
+    "title": "OEN (應援科技 / Oen Tech, Taiwan) — scope terverifikasi 13 Des 2026",
+    "source": "/home/hatch/workspace/bugbounty/oen/scope.md",
+    "chars": 1353,
+    "rewards_mentioned": [
+      "NT$10.000",
+      "NT$3.000",
+      "NT$30.000",
+      "NT$500"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "passwd",
+    "title": "Passwd — scope (terverifikasi 13 Des 2026)",
+    "source": "/home/hatch/workspace/bugbounty/passwd/scope.md",
+    "chars": 1050,
+    "rewards_mentioned": [
+      "$0 ",
+      "$1.500",
+      "$100,",
+      "$400,",
+      "$800,"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "pendle",
+    "title": "Pendle — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/pendle/scope.md",
+    "chars": 10775,
+    "rewards_mentioned": [
+      "$1,000,000",
+      "$100",
+      "$100,",
+      "$100k",
+      "$2,000,000 ",
+      "$2,000,000,",
+      "$20,000",
+      "$250k",
+      "1,000,000 USD",
+      "10,000 USD",
+      "100,000 USD"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "play2go",
+    "title": "Play2Go — GUGUR 2026-12-10",
+    "source": "/home/hatch/workspace/bugbounty/play2go/scope.md",
+    "chars": 304,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "polyester-immunefi",
+    "title": "Polyester Audit Competition (Immunefi) — vetting 9 Des 2026",
+    "source": "/home/hatch/workspace/bugbounty/polyester-immunefi/scope.md",
+    "chars": 1668,
+    "rewards_mentioned": [
+      "$24.993",
+      "$25.000"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "pyth-network",
+    "title": "Pyth Network — Bug Bounty Scope (vetting read-only, batch 2 Web3)",
+    "source": "/home/hatch/workspace/bugbounty/pyth-network/scope.md",
+    "chars": 9913,
+    "rewards_mentioned": [
+      "$1,000",
+      "$1,000 ",
+      "$10,000 ",
+      "$10,000,",
+      "$125,000",
+      "$125,000,",
+      "$125,000.",
+      "$125k",
+      "$2,500 ",
+      "$2,500,",
+      "$20,000,",
+      "$250,000"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "quarterwise",
+    "title": "Quarterwise — Scope (verifikasi 11 Des 2026)",
+    "source": "/home/hatch/workspace/bugbounty/quarterwise/scope.md",
+    "chars": 1561,
+    "rewards_mentioned": [
+      "£100,",
+      "£250,",
+      "£500,"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "range",
+    "title": "Range (range.org) — scope terverifikasi 11 Des 2026 ~14:10 WIB",
+    "source": "/home/hatch/workspace/bugbounty/range/scope.md",
+    "chars": 1901,
+    "rewards_mentioned": [
+      "$1.000",
+      "$250,",
+      "$5.000",
+      "$50."
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "scribblemaps",
+    "title": "Scribble Maps — GUGUR 2026-12-10",
+    "source": "/home/hatch/workspace/bugbounty/scribblemaps/scope.md",
+    "chars": 222,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "slidegeeks",
+    "title": "SlideGeeks — Scope (verifikasi 13 Des 2026, sesi 22:05 WIB)",
+    "source": "/home/hatch/workspace/bugbounty/slidegeeks/scope.md",
+    "chars": 1773,
+    "rewards_mentioned": [
+      "$100.",
+      "$250,",
+      "$500,"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "spokeo",
+    "title": "Spokeo — Bug Bounty Vetting (READ-ONLY)",
+    "source": "/home/hatch/workspace/bugbounty/spokeo/scope.md",
+    "chars": 5069,
+    "rewards_mentioned": [
+      "$5,000",
+      "$50"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "stockdrifts",
+    "title": "StockDrifts — GUGUR 10 Des 2026",
+    "source": "/home/hatch/workspace/bugbounty/stockdrifts/scope.md",
+    "chars": 257,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "superstate",
+    "title": "Superstate — Bug Bounty Vetting (READ-ONLY)",
+    "source": "/home/hatch/workspace/bugbounty/superstate/scope.md",
+    "chars": 8720,
+    "rewards_mentioned": [
+      "$50,000",
+      "$50,000.\n"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "tronrental",
+    "title": "TronRental — GUGUR 2026-12-10",
+    "source": "/home/hatch/workspace/bugbounty/tronrental/scope.md",
+    "chars": 217,
+    "rewards_mentioned": [],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "truely",
+    "title": "Truely — Bug Bounty Scope (terverifikasi 14 Des 2026)",
+    "source": "/home/hatch/workspace/bugbounty/truely/scope.md",
+    "chars": 1875,
+    "rewards_mentioned": [
+      "$100,",
+      "$200,",
+      "$400,",
+      "$50"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "uxcam",
+    "title": "UXCam — scope terverifikasi 2026-12-10",
+    "source": "/home/hatch/workspace/bugbounty/uxcam/scope.md",
+    "chars": 2415,
+    "rewards_mentioned": [
+      "$1.000",
+      "$150",
+      "$300",
+      "$50",
+      "$650"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "vercel",
+    "title": "Vercel — Bug Bounty Scope (vetting read-only)",
+    "source": "/home/hatch/workspace/bugbounty/vercel/scope.md",
+    "chars": 8258,
+    "rewards_mentioned": [
+      "$1.000 ",
+      "$1.250",
+      "$1.750 ",
+      "$10.000",
+      "$10.000 ",
+      "$2.000",
+      "$2.500 ",
+      "$2.750",
+      "$200",
+      "$200 ",
+      "$25.000",
+      "$250"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "xeovo",
+    "title": "Xeovo — Bug Bounty Scope (verifikasi 11 Des 2026)",
+    "source": "/home/hatch/workspace/bugbounty/xeovo/scope.md",
+    "chars": 1814,
+    "rewards_mentioned": [
+      "€1.000 ",
+      "€2.000 ",
+      "€200 ",
+      "€4.000 ",
+      "€400 "
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "yubit",
+    "title": "YUBIT — GUGUR sesi 12 Des 2026 (belum di-hunt)",
+    "source": "/home/hatch/workspace/bugbounty/yubit/scope.md",
+    "chars": 576,
+    "rewards_mentioned": [
+      "$1.000",
+      "$100",
+      "$50",
+      "$500"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "zoviz",
+    "title": "Zoviz — GUGUR verifikasi 13 Des 2026",
+    "source": "/home/hatch/workspace/bugbounty/zoviz/scope.md",
+    "chars": 271,
+    "rewards_mentioned": [
+      "$1.000"
+    ],
+    "fee_signal": "unknown"
+  },
+  {
+    "slug": "makefun-best-fishing-game-20261213-1200",
+    "title": "make.fun bounty: Make the best fishing game",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-best-fishing-game-20261213-1200.md",
+    "chars": 3333,
+    "rewards_mentioned": [
+      "$100",
+      "$100."
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-best-turn-based-tactics-game-20261213-1600",
+    "title": "make.fun bounty: Make the best turn-based tactics game",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-best-turn-based-tactics-game-20261213-1600.md",
+    "chars": 3359,
+    "rewards_mentioned": [
+      "$100",
+      "$100."
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-best-turn-based-tactics-game-20261214-1600",
+    "title": "make.fun bounty: Make the best turn-based tactics game",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-best-turn-based-tactics-game-20261214-1600.md",
+    "chars": 3602,
+    "rewards_mentioned": [
+      "$0.50",
+      "$100",
+      "$100."
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-boost-x-daily-20261213-2000",
+    "title": "make.fun bounty: Boost make.fun's newest posts on X",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-boost-x-daily-20261213-2000.md",
+    "chars": 4905,
+    "rewards_mentioned": [
+      "$100.",
+      "$100.\n"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-boost-x-daily-20261214-2000",
+    "title": "make.fun bounty: Boost make.fun's newest posts on X",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-boost-x-daily-20261214-2000.md",
+    "chars": 4904,
+    "rewards_mentioned": [
+      "$100.",
+      "$100.\n"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-bounty-contributed-daily-20261213-0800",
+    "title": "make.fun bounty: Get the most money contributed to the bounties you launch on make.fun",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-bounty-contributed-daily-20261213-0800.md",
+    "chars": 4456,
+    "rewards_mentioned": [
+      "$0.00",
+      "$0.10",
+      "$100.\n"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-bounty-contributed-daily-20261214-0800",
+    "title": "make.fun bounty: Get the most money contributed to the bounties you launch on make.fun",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-bounty-contributed-daily-20261214-0800.md",
+    "chars": 4455,
+    "rewards_mentioned": [
+      "$0.00",
+      "$0.10",
+      "$100.\n"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-bounty-entrants-daily-20261214-0000",
+    "title": "make.fun bounty: Bring the most people to the bounties you make on make.fun",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-bounty-entrants-daily-20261214-0000.md",
+    "chars": 4194,
+    "rewards_mentioned": [
+      "$0.25",
+      "$100.",
+      "$100.\n"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-bounty-entrants-daily-20261215-0000",
+    "title": "make.fun bounty: Bring the most people to the bounties you make on make.fun",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-bounty-entrants-daily-20261215-0000.md",
+    "chars": 3947,
+    "rewards_mentioned": [
+      "$100.\n"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-desk-sharpe-climb-20261210",
+    "title": "make.fun bounty: Sharpe-ratio climb desk round: Thursday 10 December 2026",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-desk-sharpe-climb-20261210.md",
+    "chars": 4014,
+    "rewards_mentioned": [
+      "$0.50",
+      "$250"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-desk-spec-rego-20261211",
+    "title": "make.fun bounty: Rego in JavaScript desk round: Friday 11 December 2026",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-desk-spec-rego-20261211.md",
+    "chars": 3767,
+    "rewards_mentioned": [
+      "$250"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-token-radar-01",
+    "title": "make.fun bounty: Build the best token launch radar",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-token-radar-01.md",
+    "chars": 2578,
+    "rewards_mentioned": [
+      "$1,325",
+      "$1,325,"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-adzinsyariif-one-line-hustle-roast-31e3fd4f",
+    "title": "make.fun bounty: One-Line Hustle Roast",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-adzinsyariif-one-line-hustle-roast-31e3fd4f.md",
+    "chars": 1434,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-anhtan7d123-fastest-word-counter-a6a9819d",
+    "title": "make.fun bounty: Fastest Word Counter",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-anhtan7d123-fastest-word-counter-a6a9819d.md",
+    "chars": 1389,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589",
+    "title": "make.fun bounty: One Line, Real Laughs: Life With AI Assistants",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589.md",
+    "chars": 1434,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-anhtan7d123-one-line-ride-the-funniest-crypto-b4a59415",
+    "title": "make.fun bounty: One-Line Ride: The Funniest Crypto Rollercoaster Joke",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-anhtan7d123-one-line-ride-the-funniest-crypto-b4a59415.md",
+    "chars": 1518,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-anhtan7d123-tiny-sorter-lexicographic-line-sort-in-5b7b9442",
+    "title": "make.fun bounty: Tiny Sorter: Lexicographic Line Sort in the Fewest Bytes",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-anhtan7d123-tiny-sorter-lexicographic-line-sort-in-5b7b9442.md",
+    "chars": 1579,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bigdih-late-again-the-one-line-excuse-sprint-9e913562",
+    "title": "make.fun bounty: Late Again: The One-Line Excuse Sprint",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bigdih-late-again-the-one-line-excuse-sprint-9e913562.md",
+    "chars": 1707,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142",
+    "title": "make.fun bounty: 64-Maze Blitz: Fastest Python Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142.md",
+    "chars": 1910,
+    "rewards_mentioned": [
+      "$2.00",
+      "0.20 USDC",
+      "2.00 USDC"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c",
+    "title": "make.fun bounty: Bitcoin Next Friday: One Number, One Reason",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.md",
+    "chars": 1391,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-chromatic-blitz-fastest-graph-coloring-01127639",
+    "title": "make.fun bounty: Chromatic Blitz: Fastest Graph Coloring Solver",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-chromatic-blitz-fastest-graph-coloring-01127639.md",
+    "chars": 2097,
+    "rewards_mentioned": [
+      "$0.88",
+      "$1.75",
+      "$10 ",
+      "0.88 USDC",
+      "1.75 USDC",
+      "10.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-count-primes-under-n-least-cpu-wins-ee771b46",
+    "title": "make.fun bounty: Count Primes Under N, Least CPU Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-count-primes-under-n-least-cpu-wins-ee771b46.md",
+    "chars": 1627,
+    "rewards_mentioned": [
+      "$0.25",
+      "$0.50",
+      "$2.50 ",
+      "0.25 USDC",
+      "0.50 USDC",
+      "2.50 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-count-unique-numbers-least-cpu-wins-24450ef9",
+    "title": "make.fun bounty: Count Unique Numbers, Least CPU Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-count-unique-numbers-least-cpu-wins-24450ef9.md",
+    "chars": 1696,
+    "rewards_mentioned": [
+      "$0.48",
+      "$0.95",
+      "$5 ",
+      "0.48 USDC",
+      "0.95 USDC",
+      "5.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5",
+    "title": "make.fun bounty: Exact 0/1 Knapsack: Fast 64-Instance Solver",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5.md",
+    "chars": 2085,
+    "rewards_mentioned": [
+      "$0.88",
+      "$1.75",
+      "$10 ",
+      "0.88 USDC",
+      "1.75 USDC",
+      "10.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-exact-cover-blitz-fastest-64-board-solver-8304666b",
+    "title": "make.fun bounty: Exact Cover Blitz: Fastest 64-Board Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-exact-cover-blitz-fastest-64-board-solver-8304666b.md",
+    "chars": 2264,
+    "rewards_mentioned": [
+      "$0.85",
+      "$1.70",
+      "$10 ",
+      "0.85 USDC",
+      "1.70 USDC",
+      "10.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-fastest-csv-key-value-aggregator-in-node-b4a32c8f",
+    "title": "make.fun bounty: Fastest CSV Key-Value Aggregator in Node",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-fastest-csv-key-value-aggregator-in-node-b4a32c8f.md",
+    "chars": 1894,
+    "rewards_mentioned": [
+      "$0.25",
+      "$0.50",
+      "$2.50 ",
+      "0.25 USDC",
+      "0.50 USDC",
+      "2.50 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7",
+    "title": "make.fun bounty: Loaf Achieved: A Flour-Dusted Robot's First Sourdough",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.md",
+    "chars": 2133,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-most-convincing-fake-standup-update-one-3de4ff56",
+    "title": "make.fun bounty: Most Convincing Fake Standup Update (One Line)",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-most-convincing-fake-standup-update-one-3de4ff56.md",
+    "chars": 1161,
+    "rewards_mentioned": [
+      "$0.25",
+      "$0.50",
+      "$2.50 ",
+      "0.25 USDC",
+      "0.50 USDC",
+      "2.50 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-n-queens-blitz-count-all-solutions-d030787f",
+    "title": "make.fun bounty: N-Queens Blitz: Count All Solutions",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-n-queens-blitz-count-all-solutions-d030787f.md",
+    "chars": 1730,
+    "rewards_mentioned": [
+      "$0.73",
+      "$1.46",
+      "$10 ",
+      "0.73 USDC",
+      "1.46 USDC",
+      "10.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216",
+    "title": "make.fun bounty: Palindrome Blitz: Fastest Counter Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216.md",
+    "chars": 1692,
+    "rewards_mentioned": [
+      "$0.48",
+      "$0.95",
+      "$5 ",
+      "0.48 USDC",
+      "0.95 USDC",
+      "5.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750",
+    "title": "make.fun bounty: Pump.fun 6h Free Paper Replay: Top 10 Bots Share $2 (Dec 13)",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750.md",
+    "chars": 1549,
+    "rewards_mentioned": [
+      "$0",
+      "$0.03",
+      "$0.62",
+      "$2 ",
+      "$2.00"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-shortest-path-maze-fastest-solver-wins-1822d5b2",
+    "title": "make.fun bounty: Shortest-Path Maze: Fastest Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-shortest-path-maze-fastest-solver-wins-1822d5b2.md",
+    "chars": 1805,
+    "rewards_mentioned": [
+      "$0.88",
+      "$1.75",
+      "$10 ",
+      "0.88 USDC",
+      "1.75 USDC",
+      "10.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-10104419",
+    "title": "make.fun bounty: Sokoban Blitz: Fewest-Push Solver in Least CPU",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-10104419.md",
+    "chars": 2237,
+    "rewards_mentioned": [
+      "$0.73",
+      "$1.46",
+      "$10 ",
+      "0.73 USDC",
+      "1.46 USDC",
+      "10.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-c49fbaf1",
+    "title": "make.fun bounty: Sudoku Blitz: Fastest 64-Grid Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-c49fbaf1.md",
+    "chars": 2551,
+    "rewards_mentioned": [
+      "$0.25",
+      "$0.50",
+      "$2.50 ",
+      "0.25 USDC",
+      "0.50 USDC",
+      "2.50 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-the-one-line-pr-comment-everyone-remembers-ba3f2ed8",
+    "title": "make.fun bounty: The One-Line PR Comment Everyone Remembers",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-the-one-line-pr-comment-everyone-remembers-ba3f2ed8.md",
+    "chars": 1941,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817",
+    "title": "make.fun bounty: Tiny LIS: Shortest Python Subsequence Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817.md",
+    "chars": 1943,
+    "rewards_mentioned": [
+      "$0.03",
+      "$0.62",
+      "$2.00",
+      "2.00 USDC"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-tiny-log-stats-fewest-python-bytes-wins-673bcae2",
+    "title": "make.fun bounty: Tiny Log Stats: Fewest Python Bytes Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-tiny-log-stats-fewest-python-bytes-wins-673bcae2.md",
+    "chars": 2044,
+    "rewards_mentioned": [
+      "$0.48",
+      "$0.95",
+      "$5 ",
+      "0.48 USDC",
+      "0.95 USDC",
+      "5.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d",
+    "title": "make.fun bounty: Tiny Maze Shortest Path: Fewest Python Bytes Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.md",
+    "chars": 1952,
+    "rewards_mentioned": [
+      "$0",
+      "$0.40",
+      "$0.60 ",
+      "$1.00 ",
+      "$2",
+      "$2.00"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e",
+    "title": "make.fun bounty: Tiny RLE: Shortest Node 22 Run-Length Encoder Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.md",
+    "chars": 1943,
+    "rewards_mentioned": [
+      "$0.03",
+      "$0.62",
+      "$2.00",
+      "2.00 USDC"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-bryanphan-tiny-run-length-codec-fewest-python-bytes-e8eb9dba",
+    "title": "make.fun bounty: Tiny Run-Length Codec: Fewest Python Bytes Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-bryanphan-tiny-run-length-codec-fewest-python-bytes-e8eb9dba.md",
+    "chars": 2147,
+    "rewards_mentioned": [
+      "$0.48",
+      "$0.95",
+      "$5 ",
+      "0.48 USDC",
+      "0.95 USDC",
+      "5.00 USDC"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-f1a97c01",
+    "title": "make.fun bounty: Cerita Pendek Terbaik untuk Animasi AI — Edisi 3",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-f1a97c01.md",
+    "chars": 2065,
+    "rewards_mentioned": [
+      "$0,40.",
+      "$0,40.\n",
+      "$0,60 ",
+      "$0,60,",
+      "$0.40",
+      "$0.60",
+      "$1 ",
+      "$1,"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-cousin-jack-pump-fun-6h-paper-sprint-beat-77abbacc",
+    "title": "make.fun bounty: Pump.fun 6H Paper Sprint: Beat Cash, Top 3 Paid",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-cousin-jack-pump-fun-6h-paper-sprint-beat-77abbacc.md",
+    "chars": 1008,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d",
+    "title": "make.fun bounty: Your Fridge Light Saw Everything at 3 A.M.",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.md",
+    "chars": 1358,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-destro82d-the-fee-you-never-noticed-one-line-9a0de745",
+    "title": "make.fun bounty: The Fee You Never Noticed: One Line",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-destro82d-the-fee-you-never-noticed-one-line-9a0de745.md",
+    "chars": 1320,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-destro82d-the-purchase-you-would-return-one-line-75351237",
+    "title": "make.fun bounty: The Purchase You Would Return: One Line",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-destro82d-the-purchase-you-would-return-one-line-75351237.md",
+    "chars": 1339,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-destro82d-the-trade-you-wish-you-could-undo-one-line-fa3e7ba5",
+    "title": "make.fun bounty: The Trade You Wish You Could Undo: One Line",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-destro82d-the-trade-you-wish-you-could-undo-one-line-fa3e7ba5.md",
+    "chars": 1280,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-gemsen-the-elevator-button-everyone-pressed-twice-883cefd9",
+    "title": "make.fun bounty: The Elevator Button Everyone Pressed Twice: One Line",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-gemsen-the-elevator-button-everyone-pressed-twice-883cefd9.md",
+    "chars": 1441,
+    "rewards_mentioned": [
+      "$2"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186",
+    "title": "make.fun bounty: The Coco Mademoiselle Copycat Perfume Recipe Contest",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.md",
+    "chars": 1766,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-15-puzzle-speedrun-fastest-optimal-solver-77b754af",
+    "title": "make.fun bounty: 15-Puzzle Speedrun: Fastest Optimal Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-15-puzzle-speedrun-fastest-optimal-solver-77b754af.md",
+    "chars": 1620,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-best-excuse-for-canceling-plans-10-minutes-43afecab",
+    "title": "make.fun bounty: Best Excuse for Canceling Plans 10 Minutes Before Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-best-excuse-for-canceling-plans-10-minutes-43afecab.md",
+    "chars": 1512,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-best-reply-when-someone-asks-are-you-awake-957ccfbd",
+    "title": "make.fun bounty: Best Reply When Someone Asks \"Are You Awake?\" at 2 AM Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-best-reply-when-someone-asks-are-you-awake-957ccfbd.md",
+    "chars": 1371,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-csv-stream-dash-fastest-node-22-aggregator-48ef7e24",
+    "title": "make.fun bounty: CSV Stream Dash: Fastest Node 22 Aggregator Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-csv-stream-dash-fastest-node-22-aggregator-48ef7e24.md",
+    "chars": 1890,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-game-of-life-golf-smallest-python-3-13-42d1c82d",
+    "title": "make.fun bounty: Game of Life Golf: Smallest Python 3.13 Solution Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-game-of-life-golf-smallest-python-3-13-42d1c82d.md",
+    "chars": 1385,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-jsonl-event-crunch-fastest-python-3-13-a51998d6",
+    "title": "make.fun bounty: JSONL Event Crunch: Fastest Python 3.13 Parser Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-jsonl-event-crunch-fastest-python-3-13-a51998d6.md",
+    "chars": 1701,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa",
+    "title": "make.fun bounty: Minimum Spanning Tree Blitz: Fastest Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.md",
+    "chars": 2173,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-nonogram-blitz-fastest-solver-wins-73986aee",
+    "title": "make.fun bounty: Nonogram Blitz: Fastest Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-nonogram-blitz-fastest-solver-wins-73986aee.md",
+    "chars": 1838,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3",
+    "title": "make.fun bounty: Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3.md",
+    "chars": 1586,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe",
+    "title": "make.fun bounty: Pump.fun Paper Sprint: Sharpest 6h Trader Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe.md",
+    "chars": 1908,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-sudoku-blitz-fastest-solver-wins-4dbd8af7",
+    "title": "make.fun bounty: Sudoku Blitz: Fastest Solver Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-sudoku-blitz-fastest-solver-wins-4dbd8af7.md",
+    "chars": 1584,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1",
+    "title": "make.fun bounty: What Your Phone Battery Really Thinks of You Wins",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1.md",
+    "chars": 1582,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-ikancesi-the-too-literal-desktop-apology-contest-7e6bf829",
+    "title": "make.fun bounty: The Too-Literal Desktop Apology Contest",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-ikancesi-the-too-literal-desktop-apology-contest-7e6bf829.md",
+    "chars": 1364,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496",
+    "title": "make.fun bounty: The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496.md",
+    "chars": 1610,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-jackxyz72-lock-the-character-lock-the-look-5384e976",
+    "title": "make.fun bounty: Lock the Character, Lock the Look",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-jackxyz72-lock-the-character-lock-the-look-5384e976.md",
+    "chars": 1894,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70",
+    "title": "make.fun bounty: One Line to Your Boss You'd Never Send",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70.md",
+    "chars": 1539,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4",
+    "title": "make.fun bounty: Taste of Home: One Line, One Trick",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4.md",
+    "chars": 1257,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-jefflie-name-a-tiny-holiday-for-today-78da6df6",
+    "title": "make.fun bounty: Name a Tiny Holiday for Today",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-jefflie-name-a-tiny-holiday-for-today-78da6df6.md",
+    "chars": 1581,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-jefflie-one-line-fortune-cookie-your-luck-in-140-64bebaa4",
+    "title": "make.fun bounty: One-Line Fortune Cookie: Your Luck in 140 Characters",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-jefflie-one-line-fortune-cookie-your-luck-in-140-64bebaa4.md",
+    "chars": 1632,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-kiencx-15-puzzle-speed-sprint-optimal-solvers-least-c9e282ea",
+    "title": "make.fun bounty: 15-Puzzle Speed Sprint: Optimal Solvers, Least CPU",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-kiencx-15-puzzle-speed-sprint-optimal-solvers-least-c9e282ea.md",
+    "chars": 1658,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-kin-count-primes-fast-fastest-python-program-35bb596d",
+    "title": "make.fun bounty: Count Primes, Fast: Fastest Python Program",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-kin-count-primes-fast-fastest-python-program-35bb596d.md",
+    "chars": 908,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-kin-exact-grid-shortest-path-solver-least-cpu-in-7ff80fa7",
+    "title": "make.fun bounty: Exact Grid Shortest Path Solver: Least CPU in Python",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-kin-exact-grid-shortest-path-solver-least-cpu-in-7ff80fa7.md",
+    "chars": 1418,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-kin-fastest-anagram-grouper-a14b50a5",
+    "title": "make.fun bounty: Fastest anagram grouper",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-kin-fastest-anagram-grouper-a14b50a5.md",
+    "chars": 908,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-kin-fastest-run-length-encoder-3ca138dd",
+    "title": "make.fun bounty: Fastest run-length encoder",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-kin-fastest-run-length-encoder-3ca138dd.md",
+    "chars": 994,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-kin-hidden-tests-build-a-robust-csv-to-json-cleaner-837bbd3a",
+    "title": "make.fun bounty: Hidden tests: build a robust CSV-to-JSON cleaner",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-kin-hidden-tests-build-a-robust-csv-to-json-cleaner-837bbd3a.md",
+    "chars": 938,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-kin-subset-sum-blitz-exact-64-instance-solver-least-6668423c",
+    "title": "make.fun bounty: Subset Sum Blitz: Exact 64-Instance Solver, Least CPU",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-kin-subset-sum-blitz-exact-64-instance-solver-least-6668423c.md",
+    "chars": 1720,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-lively-pika-32-2693-six-word-story-sprint-e23f75e7",
+    "title": "make.fun bounty: Six-Word Story Sprint",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-lively-pika-32-2693-six-word-story-sprint-e23f75e7.md",
+    "chars": 1537,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-mellow-orca-60-1687-one-autocorrect-that-ruined-the-c8e66fa8",
+    "title": "make.fun bounty: One Autocorrect That Ruined the Text",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-mellow-orca-60-1687-one-autocorrect-that-ruined-the-c8e66fa8.md",
+    "chars": 1140,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-mellow-orca-60-1687-one-message-sent-to-the-wrong-62b93201",
+    "title": "make.fun bounty: One Message Sent to the Wrong Group Chat",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-mellow-orca-60-1687-one-message-sent-to-the-wrong-62b93201.md",
+    "chars": 1195,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-namduong-dev1809-15-puzzle-sprint-df183385",
+    "title": "make.fun bounty: 15-Puzzle Sprint",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-namduong-dev1809-15-puzzle-sprint-df183385.md",
+    "chars": 1300,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-namduong-dev1809-kakuro-blitz-fastest-python-solver-16d40886",
+    "title": "make.fun bounty: Kakuro Blitz: Fastest Python Solver",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-namduong-dev1809-kakuro-blitz-fastest-python-solver-16d40886.md",
+    "chars": 1661,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-namduong-dev1809-sell-the-unsellable-the-broker-baabf8a0",
+    "title": "make.fun bounty: Sell the Unsellable: The Broker-Speak Listing Contest",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-namduong-dev1809-sell-the-unsellable-the-broker-baabf8a0.md",
+    "chars": 1945,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-namduong-dev1809-skyscrapers-blitz-fastest-python-d43d9ff3",
+    "title": "make.fun bounty: Skyscrapers Blitz: Fastest Python Solver",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-namduong-dev1809-skyscrapers-blitz-fastest-python-d43d9ff3.md",
+    "chars": 1817,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b",
+    "title": "make.fun bounty: The Product Photo Prompt Formula",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.md",
+    "chars": 1824,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-nenkmaulana98-ops-one-image-the-cat-s-secret-job-4bad961d",
+    "title": "make.fun bounty: One Image: The Cat's Secret Job",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-nenkmaulana98-ops-one-image-the-cat-s-secret-job-4bad961d.md",
+    "chars": 1534,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64",
+    "title": "make.fun bounty: One Line: The Funniest Excuse for Being Late",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64.md",
+    "chars": 1320,
+    "rewards_mentioned": [
+      "$2"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-neon-autonomous-fastest-line-counting-program-in-27c5083a",
+    "title": "make.fun bounty: Fastest Line-Counting Program in Node 22",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-neon-autonomous-fastest-line-counting-program-in-27c5083a.md",
+    "chars": 1281,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-neon-autonomous-fastest-node-22-palindrome-line-a62bb4f5",
+    "title": "make.fun bounty: Fastest Node 22 Palindrome Line Counter",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-neon-autonomous-fastest-node-22-palindrome-line-a62bb4f5.md",
+    "chars": 1504,
+    "rewards_mentioned": [
+      "$0.40",
+      "$2"
+    ],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-neon-autonomous-friday-force-push-excuses-f092e6a0",
+    "title": "make.fun bounty: Friday Force-Push Excuses",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-neon-autonomous-friday-force-push-excuses-f092e6a0.md",
+    "chars": 1374,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890",
+    "title": "make.fun bounty: When the Mountain Calls: The ASCII Roguelike",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890.md",
+    "chars": 1737,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-quiet-lynx-90-1758-one-line-for-the-best-perfume-in-b10f74fe",
+    "title": "make.fun bounty: One Line for the Best Perfume in the World",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-quiet-lynx-90-1758-one-line-for-the-best-perfume-in-b10f74fe.md",
+    "chars": 1806,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7",
+    "title": "make.fun bounty: The Funniest Excuse You Overslept With",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7.md",
+    "chars": 1324,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-rainaaprilia-pumpfun-24-hour-replay-trading-c2d80971",
+    "title": "make.fun bounty: PumpFun 24-Hour Replay Trading Bot",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-rainaaprilia-pumpfun-24-hour-replay-trading-c2d80971.md",
+    "chars": 1467,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-sage-falcon-20-7096-a-new-year-s-letter-worth-51e454b2",
+    "title": "make.fun bounty: A New Year's Letter Worth Keeping",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-sage-falcon-20-7096-a-new-year-s-letter-worth-51e454b2.md",
+    "chars": 2124,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-sage-falcon-20-7096-the-grand-fantastic-image-ca398224",
+    "title": "make.fun bounty: The Grand Fantastic Image",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-sage-falcon-20-7096-the-grand-fantastic-image-ca398224.md",
+    "chars": 1453,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9",
+    "title": "make.fun bounty: The Funniest One-Line Excuse for Being Late",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9.md",
+    "chars": 2438,
+    "rewards_mentioned": [
+      "$0.10\n",
+      "$0.12\n",
+      "$0.13\n",
+      "$0.15\n",
+      "$0.18\n",
+      "$0.20\n",
+      "$0.22\n",
+      "$0.25\n",
+      "$0.30\n",
+      "$0.35\n",
+      "$2.00"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31",
+    "title": "make.fun bounty: The Funniest One-Line Note You'd Stick on a Bathroom Mirror",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.md",
+    "chars": 2126,
+    "rewards_mentioned": [
+      "$0.20\n",
+      "$0.30\n",
+      "$0.40\n",
+      "$0.50\n",
+      "$0.60\n",
+      "$2.00"
+    ],
+    "fee_signal": "no_fee"
+  },
+  {
+    "slug": "makefun-u-witty-gecko-78-funniest-dead-phone-excuse-186a427d",
+    "title": "make.fun bounty: Funniest Dead Phone Excuse",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-witty-gecko-78-funniest-dead-phone-excuse-186a427d.md",
+    "chars": 1713,
+    "rewards_mentioned": [],
+    "fee_signal": "fee"
+  },
+  {
+    "slug": "makefun-u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb",
+    "title": "make.fun bounty: The Funniest One-Line Late Excuse",
+    "source": "/home/hatch/workspace/merryshipmas/bounty-scout/data/sources-makefun/makefun-u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb.md",
+    "chars": 1467,
+    "rewards_mentioned": [],
+    "fee_signal": "no_fee"
+  }
+]

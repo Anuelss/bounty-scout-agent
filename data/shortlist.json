@@ -1,0 +1,93 @@
+{
+  "engine": "subq-savant-1.4",
+  "usage": {
+    "prompt_tokens": 123691,
+    "completion_tokens": 5065,
+    "total_tokens": 128756,
+    "prompt_tokens_details": {
+      "cached_tokens": 123648
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3697
+    }
+  },
+  "finish_reason": "stop",
+  "prompt_chars": 414209,
+  "shortlist": [
+    {
+      "program": "fluid-instadapp",
+      "title": "Fluid / Instadapp",
+      "reward": "Smart contract: Critical Max $500,000 / Min $10,000; High Max $100,000 / Min $5,000",
+      "fee": "none stated",
+      "why_fit": "The Fluid Sui (Move) packages were added to scope on 25 Nov 2026, a fresh surface that fits your smart-contract review skills. The program page explicitly states no KYC is required for payout.",
+      "first_step": "Clone the public Instadapp repo and diff the new Fluid Sui lending/vault/oracle logic against the EVM implementation, then build a local fork PoC.",
+      "risk": "There is no written safe harbor, and only Critical/High rewards are published, so smaller findings may not pay."
+    },
+    {
+      "program": "across-protocol",
+      "title": "Across Protocol",
+      "reward": "Low $250; Medium $1,000; High $10,000; Critical up to $1,000,000",
+      "fee": "none stated",
+      "why_fit": "It is self-hosted with free email submission, an explicit AI-agent rule, and public source across contracts, bots and frontend, which suits contract review and technical writing. No KYC or stake is mentioned.",
+      "first_step": "Read the Across and UMA bug-bounty pages plus the across-protocol repo, then pick one off-chain bot or frontend path to review on a local fork.",
+      "risk": "Payout currency is ambiguous (case-by-case versus $UMA in the referenced UMA terms), and the core contracts are heavily audited."
+    },
+    {
+      "program": "pyth-network",
+      "title": "Pyth Network",
+      "reward": "Smart contract: Critical Max $125,000 / Min $10,000; High Max $50,000 / Min $5,000; Medium Max $10,000 / Min $1,000; Low Max $2,500 / Min $1,000",
+      "fee": "none stated",
+      "why_fit": "Local-fork testing is the official rule, payout is USDC on Ethereum, and the Lazer Sui/Cardano assets are the freshest surface. It fits web3 review.",
+      "first_step": "Read the Pyth audit reports as an exclusion list, then fork-test the Pyth Lazer Sui or Cardano integration locally.",
+      "risk": "KYC and W-8BEN are required for payout, safe harbor is not explicit, and a possible Immunefi submission fee is unverified."
+    },
+    {
+      "program": "betterteam",
+      "title": "Betterteam",
+      "reward": "Critical $1.000–$2.000; High $400–$800; Medium $150–$400; Low $50–$150",
+      "fee": "none stated",
+      "why_fit": "The program is young (~7 weeks), has a very detailed scope, explicit AI-assisted-tool rules and free trial accounts. It matches your testing, research and technical-writing skills.",
+      "first_step": "Sign up for a free trial using an email containing \"bugbounty\" and read the scope and known-issues list before any testing.",
+      "risk": "Payout is PayPal/bank only (no crypto), a trial account is required, and hosting-provider IPs may be blocked at signup."
+    },
+    {
+      "program": "maxy",
+      "title": "Maxy",
+      "reward": "Critical up to $100,000; High up to $25,000; Medium up to $5,000; Low up to $1,000",
+      "fee": "none stated",
+      "why_fit": "Rewards are paid in USDC, the settler/verifier source is verified on Sourcify with public ABIs, and a sandbox exists for API testing. It suits contract review plus Python.",
+      "first_step": "Review the public settler/verifier source and ABI, then build a local fork test around the four escrow exit paths.",
+      "risk": "There is no explicit safe harbor, only a good-faith sentence, so keep all proofs on fork or sandbox."
+    },
+    {
+      "program": "superstate",
+      "title": "Superstate",
+      "reward": "Critical minimum $50,000; below critical assessed case by case",
+      "fee": "none stated",
+      "why_fit": "It has a strong explicit safe harbor, a local-fork/testnet-only rule, and public USTB repos. That fits contract review and careful technical writing.",
+      "first_step": "Read the USTB and onchain-redemptions repos plus the audit list, then fork-test the allowlist/redemption logic on Sepolia.",
+      "risk": "Payout requires KYC and sanctions screening, and the program warns that AI-driven noise is treated as malicious."
+    },
+    {
+      "program": "linear",
+      "title": "Linear",
+      "reward": "unknown",
+      "fee": "none stated",
+      "why_fit": "It is a self-hosted email program with cross-workspace IDOR as an explicitly higher-paid focus area and a free workspace. It fits testing and research.",
+      "first_step": "Create two free Linear workspaces and manually map the client-api, sync and public API authorization surface (no scanners).",
+      "risk": "Reward amounts and payout method are not published, and automated scanning of any kind is banned."
+    },
+    {
+      "program": "exponent",
+      "title": "Exponent",
+      "reward": "Smart contract: Critical $300,000; High $100,000; Medium $10,000; Low $2,500",
+      "fee": "none stated",
+      "why_fit": "It pays USDC on Solana, has public source, and focuses on fund-loss and accounting bugs, which fits smart-contract review. No deposit or KYC is stated.",
+      "first_step": "Read the public audit reports as exclusions, then review the newest tranching/vault code locally without touching mainnet.",
+      "risk": "There is no written safe harbor, and the frontend/API scope is undefined."
+    }
+  ],
+  "latency_s": 90.17,
+  "corpus_chars": 412923,
+  "programs": 146
+}

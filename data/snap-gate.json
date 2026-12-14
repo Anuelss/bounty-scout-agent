@@ -1,0 +1,74 @@
+[
+  {
+    "program": "fluid-instadapp",
+    "verdict": "go",
+    "fee_ok": 0.9998829364776611,
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "go",
+        "probabilities": {
+          "go": 0.998565137386322,
+          "no_go": 0.0014349354896694422
+        },
+        "confidence": 0.997130274772644
+      },
+      "fee_ok": {
+        "type": "noul",
+        "noul": 0.9998829364776611
+      }
+    },
+    "usage": {
+      "input_tokens": 336,
+      "output_tokens": 0
+    }
+  },
+  {
+    "program": "across-protocol",
+    "verdict": "go",
+    "fee_ok": 0.9995177984237671,
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "go",
+        "probabilities": {
+          "go": 0.9871556758880615,
+          "no_go": 0.012844362296164036
+        },
+        "confidence": 0.974311351776123
+      },
+      "fee_ok": {
+        "type": "noul",
+        "noul": 0.9995177984237671
+      }
+    },
+    "usage": {
+      "input_tokens": 324,
+      "output_tokens": 0
+    }
+  },
+  {
+    "program": "pyth-network",
+    "verdict": "go",
+    "fee_ok": 0.9959298968315125,
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "go",
+        "probabilities": {
+          "go": 0.9598690867424011,
+          "no_go": 0.04013094678521156
+        },
+        "confidence": 0.9197381734848022
+      },
+      "fee_ok": {
+        "type": "noul",
+        "noul": 0.9959298968315125
+      }
+    },
+    "usage": {
+      "input_tokens": 357,
+      "output_tokens": 0
+    }
+  }
+]

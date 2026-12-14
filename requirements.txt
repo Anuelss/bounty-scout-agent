@@ -1,0 +1,3 @@
+# Core (corpus/ranking/gate/CLI) is pure Python stdlib.
+# Only the Fetch.ai agent runtime needs this:
+uagents>=0.22
