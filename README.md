@@ -54,3 +54,11 @@ programs (412,923 chars); one real Savant request over the full corpus
 `data/run-2026-12-14.md`; demo screenshot in `demo.png`. Remaining:
 Fetch.ai brief/hosting decision, Agentverse registration, Shipmas
 submit (due 20 Dec 14:59 WIB).
+
+## Sample ranked bounty (no login needed)
+
+Input: `skills: python, research, web security; 10 hours/week` →
+1. Across Protocol (score 33.0; factors: skill match +20, no fee +8,
+reward +5), 2. Kamino (23.0), 3. Pyth Network (18.5). Each reply shows
+claim status, deadline, score, and top scoring factors; unstated values
+are labelled unknown. Full sample in `AGENTVERSE_README.md`.

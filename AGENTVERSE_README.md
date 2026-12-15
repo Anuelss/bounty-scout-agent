@@ -31,3 +31,15 @@ one-line/quick tasks, security skills surface bug-bounty programs.
 Repo + demo: https://github.com/Anuelss/bounty-scout-agent
 
 Tags: bounty, bug bounty, jobs, earn, web3, research, make.fun, scout
+
+## Sample ranked bounty (no login needed)
+
+Input: `skills: python, research, web security; 10 hours/week`
+
+1. **Across Protocol — Bug Bounty Scope** — Reward $1,000–$1,000,000, fee none stated, score 33.0. Claim status: unknown (verify official page). Deadline: unknown (verify official page). Top scoring factors: skill match research+security (+20); no entry fee (+8); reward size (+5).
+2. **Kamino — Bug Bounty Scope** — Reward up to $1.5M, fee none stated, score 23.0. Claim status/deadline: unknown, verify. Factors: security match (+10); no fee (+8); reward (+5).
+3. **Pyth Network — Bug Bounty Scope** — Reward $1,000–$10,000, fee none stated, score 18.5. Claim status/deadline: unknown, verify. Factors: security match (+10); no fee (+8); reward (+0.5).
+
+Every chat reply now shows claim status, deadline, score, and top
+scoring factors per bounty. Unknown values are labelled unknown, never
+invented — always verify live terms before starting.

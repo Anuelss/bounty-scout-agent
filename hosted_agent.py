@@ -61,13 +61,29 @@ def rank(profile: dict, top: int = 5) -> list[dict]:
         hay = f"{slug} {title}".lower()
         hits = [s for s in profile["skills"]
                 if any(w in hay for w in SKILL_WORDS[s])]
-        score = len(hits) * 10 + (8 if fee == "no_fee" else 0)
-        score += min(_reward_value(rewards), 100_000) / 20_000
+        factors = []
+        if hits:
+            factors.append((len(hits) * 10,
+                            f"skill match ({', '.join(hits)})"))
+        if fee == "no_fee":
+            factors.append((8, "no entry fee stated"))
+        reward_pts = min(_reward_value(rewards), 100_000) / 20_000
+        if reward_pts:
+            factors.append((reward_pts, "reward size"))
         if profile["hours_per_week"] <= 5 and "one-line" in hay:
-            score += 6  # quick wins for low time budgets
-        scored.append((score, slug, title, rewards, fee, hits))
+            factors.append((6, "quick win for low time budget"))
+        score = sum(v for v, _ in factors)
+        factors.sort(reverse=True)
+        scored.append((score, slug, title, rewards, fee, hits, factors))
     scored.sort(reverse=True)
-    return [{"program": s, "title": t,
+    return [{"program": s, "title": t, "score": round(score, 1),
+             "top_scoring_factors": [f"{name} (+{v:g})"
+                                     for v, name in factors[:3]]
+             or ["baseline listing"],
+             "claim_status": "unknown — not tracked in brief snapshot; "
+                             "verify on official page",
+             "deadline": "unknown — not stated in brief snapshot; "
+                         "verify on official page",
              "reward": ", ".join(r) or "unknown (not stated in brief)",
              "fee": "none stated" if f == "no_fee" else "unknown — verify",
              "why_fit": ("Matches your " + ", ".join(h) + " skills."
@@ -76,7 +92,7 @@ def rank(profile: dict, top: int = 5) -> list[dict]:
                            "and reward, then start with the smallest task.",
              "risk": "Brief snapshot from Dec 2026 — verify live terms "
                      "before starting."}
-            for _, s, t, r, f, h in scored[:top]]
+            for score, s, t, r, f, h, factors in scored[:top]]
 
 
 def handle_message(text: str) -> str:
@@ -91,7 +107,12 @@ def handle_message(text: str) -> str:
              f"bounty briefs:", ""]
     for i, it in enumerate(rank(profile), 1):
         lines += [f"{i}. {it['title']} [{it['program']}]",
-                  f"   Reward: {it['reward']} | Fee: {it['fee']}",
+                  f"   Reward: {it['reward']} | Fee: {it['fee']} | "
+                  f"Score: {it['score']}",
+                  f"   Claim status: {it['claim_status']}",
+                  f"   Deadline: {it['deadline']}",
+                  "   Top scoring factors: "
+                  + "; ".join(it['top_scoring_factors']),
                   f"   Why: {it['why_fit']}",
                   f"   First step: {it['first_step']}",
                   f"   Risk: {it['risk']}", ""]
