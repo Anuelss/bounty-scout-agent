@@ -14,7 +14,7 @@ program page before starting.
 > skills: python, research, web security; 10 hours/week — find me a
 > bounty with a clear reward and no entry fee
 
-> I write and do design, 5 jam — quick wins please
+> I write and do design, 5 hours — quick wins please
 
 Different skills/hours give a different ranking: low time budgets favour
 one-line/quick tasks, security skills surface bug-bounty programs.

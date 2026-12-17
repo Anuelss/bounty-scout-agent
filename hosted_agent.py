@@ -8,7 +8,7 @@ lives in the repo: github.com/Anuelss/bounty-scout-agent).
 
 Chat examples:
   skills: python, research, web security; 10 hours/week
-  I write and do design, 5 jam — find me a bounty, no entry fee
+  I write and do design, 5 hours — find me a bounty, no entry fee
 """
 from __future__ import annotations
 
