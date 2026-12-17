@@ -13,13 +13,13 @@ def test_embedded_index_has_no_fee_programs():
 
 
 def test_profile_parse():
-    p = parse_profile("skills: python, design; 6 jam")
+    p = parse_profile("skills: python, design; 6 hours")
     assert "python" in p["skills"] and p["hours_per_week"] == 6
 
 
 def test_ranking_changes_with_profile():
     a = rank(parse_profile("python security 10 hours"))[0]["program"]
-    b = rank(parse_profile("writing stories 3 jam"))[0]["program"]
+    b = rank(parse_profile("writing stories 3 hours"))[0]["program"]
     assert a != b
 
 
