@@ -26,7 +26,7 @@ SOURCE_GLOBS = [str(Path.home() / "workspace/bugbounty/*/scope.md")]
 def parse_profile(text: str) -> dict:
     """Extract skills/hours from a free-text chat message, else defaults."""
     profile = json.loads(json.dumps(DEFAULT_PROFILE))
-    hours = re.search(r"(\d+)\s*(?:h|hours?|jam)\b", text, re.I)
+    hours = re.search(r"(\d+)\s*(?:h|hours?)\b", text, re.I)
     if hours:
         profile["hours_per_week"] = int(hours.group(1))
     skills = re.search(r"skills?\s*[:=]\s*([^\n.;]+)", text, re.I)
